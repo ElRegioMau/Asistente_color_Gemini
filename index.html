@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini Círculo Interactivo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>🎨 Asistente Gemini - Cambia el color del círculo</h2>
+
+    <canvas id="circleCanvas" width="300" height="300"></canvas>
+
+    <div class="chat-area">
+      <input id="user-input" type="text" placeholder="Pídele un color (ej. 'Hazlo azul')" />
+      <button id="send-btn">Enviar</button>
+    </div>
+
+    <div id="response" class="response"></div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
